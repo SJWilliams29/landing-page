@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+}
+
+/* Styles for header section */
+
+.header {
+    display: flex;
+    background-color: #1f2937;
+    height: 80px;
+    padding: 30px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    color: #f9faf8;
+    font-weight: 700;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    margin-left: auto;
+    gap: 50px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #e5e7eb;
+}
