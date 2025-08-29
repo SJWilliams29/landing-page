@@ -37,3 +37,54 @@ a {
     font-size: 18px;
     color: #e5e7eb;
 }
+
+/* Hero Section Styles */
+
+.hero {
+    display: flex;
+    height: 400px;
+    background-color: #1f2937;
+    padding: 80px;
+    align-items: stretch;
+    justify-content: space-evenly;
+}
+
+.hero-text {
+    display: flex;
+    width: 400px;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    flex-shrink: 1;
+}
+
+.image-placeholder {
+    width: 400px;
+    background-color: #606060;
+    color: #f4fbf4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 1;
+}
+
+.hero-header {
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+.hero-btn {
+    font-size: 18px;
+    color: #f9faf8;
+    background-color: #3882f6;
+    padding: 5px 20px;
+    border-radius: 10px;
+    border: none;
+}
