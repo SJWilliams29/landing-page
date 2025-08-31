@@ -157,3 +157,33 @@ a {
     align-self: flex-end;
     padding-right: 50px;
 }
+
+.call-to-action {
+    background-color: #3882f6;
+    margin: 100px 300px;
+    padding: 40px 100px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-boldtext {
+    color: #f9faf8;
+    font-weight: 900;
+    font-size: 24px;
+}
+
+.cta-subtext {
+    color: #e5e7eb;
+}
+
+.cta-btn {
+    padding: 10px 50px;
+    background-color: #3882f6;
+    border: 2px solid #f9faf8;
+    color: #f9faf8;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 700;
+}
