@@ -187,3 +187,15 @@ a {
     font-size: 18px;
     font-weight: 700;
 }
+
+/* Footer Styles */
+
+.footer {
+    background-color: #1f2937;
+    color: #f9faf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    font-size: 20px;
+}
