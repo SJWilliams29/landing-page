@@ -132,3 +132,28 @@ a {
     text-align: center;
     color: #5a5a5a;
 }
+
+/* Quote Section Styles */
+
+.quote {
+    background-color: #e5e7eb;
+    padding: 120px 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.quote-text {
+    font-size: 36px;
+    font-weight: 200;
+    font-style: italic;
+    color: #1f2937;
+}
+
+.quote-speaker {
+    font-size: 20px;
+    font-weight: 900;
+    align-self: flex-end;
+    padding-right: 50px;
+}
