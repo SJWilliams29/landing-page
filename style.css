@@ -88,3 +88,47 @@ a {
     border-radius: 10px;
     border: none;
 }
+
+/* Information Section Styles */
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.info-header {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+}
+
+.cards {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #3882f6;
+    border-radius: 20px;
+}
+
+.card-text {
+    width: 200px;
+    text-align: center;
+    color: #5a5a5a;
+}
